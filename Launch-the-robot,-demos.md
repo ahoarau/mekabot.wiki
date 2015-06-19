@@ -6,7 +6,11 @@ ssh meka-mob
 ```
 m3rt_server_run
 ```
-
+### System introspection
+```
+# Check battery levels. Choose pwr component and press any key except 'o', 'f' or 'q'
+m3_demo_pwr.py 
+```
 ### Launch a demo
 
 Demos are located in /usr/local/bin, not all of them are working but at least a few:
